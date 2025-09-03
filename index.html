@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Completa de Lógica, Programación y Redes</title>
+
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Guía Definitiva: Lógica, Programación y Administración de Redes</h1>
+        <p>Un recorrido exhaustivo por los conceptos fundamentales que cimentan el desarrollo de software y la gestión de la infraestructura de TI, desde los orígenes hasta las aplicaciones más modernas.</p>
+    </header>
+
+    <main>
+        <nav id="sidebar">
+            <h3>Contenido</h3>
+            <ul>
+                <li><a href="#tema-1">TEMA 1: Programación</a></li>
+                <ul>
+                    <li><a href="#intro-programacion">1. Introducción a los Estilos</a></li>
+                    <li><a href="#logica-vs-logica-pro">1.1 Lógica vs. Programación Lógica</a></li>
+                    <li><a href="#estilos-programacion">1.2 Diferentes Estilos de Programación</a></li>
+                    <ul>
+                        <li><a href="#imperativa">1.2.1 Programación Imperativa</a></li>
+                        <li><a href="#poo">1.2.2 Programación Orientada a Objetos</a></li>
+                        <li><a href="#funcional">1.2.3 Programación Funcional</a></li>
+                        <li><a href="#logica">1.2.4 Programación Lógica</a></li>
+                    </ul>
+                    <li><a href="#analisis-estilos">1.3 Analizando Diferentes Estilos</a></li>
+                    <ul>
+                        <li><a href="#evaluacion-expresiones">1.3.1 Evaluación de Expresiones</a></li>
+                        <li><a href="#tipos-datos">1.3.2 Tipos de Datos</a></li>
+                        <li><a href="#disciplina-tipos">1.3.3 Disciplina de Tipos</a></li>
+                        <li><a href="#funciones">1.3.4 Funciones</a></li>
+                    </ul>
+                    <li><a href="#conclusiones-tema1">1.4 Conclusiones del Tema</a></li>
+                </ul>
+                <li><a href="#tema-2">TEMA 2: Administración de Redes</a></li>
+                <ul>
+                    <li><a href="#intro-redes">2. Introducción a la Administración</a></li>
+                    <li><a href="#fcaps">2.1 Funciones de la Administración (FCAPS)</a></li>
+                    <ul>
+                        <li><a href="#configuracion">2.1.1 Configuración</a></li>
+                        <li><a href="#fallas">2.1.2 Fallas (Fault)</a></li>
+                        <li><a href="#contabilidad">2.1.3 Contabilidad</a></li>
+                        <li><a href="#desempeno">2.1.4 Desempeño</a></li>
+                        <li><a href="#seguridad">2.1.5 Seguridad</a></li>
+                    </ul>
+                    <li><a href="#relacion-programacion-redes">2.2 Relación Programación y Redes</a></li>
+                </ul>
+            </ul>
+        </nav>
+        
+        <div class="content">
+            <section id="tema-1">
+                <h2>TEMA 1: Programación Lógica y Funcional: Conceptos Fundamentales</h2>
+    
+                <article id="intro-programacion">
+                    <h3>1.1 Introducción a los Estilos de Programación</h3>
+                    <p>Un <b>paradigma de programación</b> es una forma de conceptualizar la solución a un problema computacional. Es un conjunto de principios y conceptos que guían la escritura de código. Históricamente, la programación ha evolucionado de un enfoque <b>imperativo</b>, que se centra en una secuencia de instrucciones para cambiar el estado de la memoria, a un enfoque <b>declarativo</b>, que se enfoca en describir el resultado deseado, dejando que el motor del lenguaje determine cómo lograrlo. Esta diversidad de estilos no es casual; cada uno ofrece una caja de herramientas distinta, optimizada para diferentes tipos de problemas, desde el control preciso de hardware hasta el manejo de la concurrencia a gran escala.</p>
+                    <img src="https://placehold.co/600x400/004d40/white?text=Evolución+de+paradigmas" alt="Diagrama de la evolución de los paradigmas de programación, desde lo imperativo a lo declarativo.">
+                    
+                    <div class="interesting-fact-box">
+                        <h4>Dato Histórico:</h4>
+                        <p>Los primeros lenguajes, como el ensamblador y Fortran, eran puramente imperativos. El paso a lo declarativo fue una revolución, impulsada por lenguajes como Lisp (1958) para la programación funcional y Prolog (1972) para la programación lógica, que buscaban una forma de pensar sobre el código más cercana a las matemáticas y la lógica formal.</p>
+                    </div>
+                </article>
+    
+                <article id="logica-vs-logica-pro">
+                    <h3>1.2 La Gran Confusión: Lógica de Programación vs. Programación Lógica</h3>
+                    <p>Esta es una distinción crucial que a menudo causa confusión. La <b>lógica de programación</b> no es un paradigma, sino una <b>habilidad de pensamiento</b>. Es la capacidad de organizar y estructurar ideas para crear una secuencia de pasos (un algoritmo) que resuelva un problema.  Esta habilidad es fundamental y se aplica a cualquier lenguaje o estilo de programación.</p>
+                    <p>Por otro lado, la <b>programación lógica</b> es un paradigma de programación formal y específico. En este estilo, el programador no escribe un algoritmo paso a paso, sino que define un conjunto de <b>hechos</b> y <b>reglas</b>. El motor del lenguaje de programación (como Prolog) utiliza la inferencia lógica para buscar una solución que satisfaga esas reglas. Es una forma de pensar y programar completamente diferente a la imperativa.</p>
+                </article>
+    
+                <article id="estilos-programacion">
+                    <h3>1.3 Diferentes Estilos de Programación</h3>
+                    <h4 id="imperativa">1.3.1 Programación Imperativa</h4>
+                    <p>La programación imperativa se enfoca en <b>cómo</b> se hacen las cosas, controlando el flujo del programa con estructuras como bucles (<code>for</code>, <code>while</code>) y condicionales (<code>if-else</code>) para cambiar el estado de las variables. . Es el paradigma más antiguo y el que la mayoría de los programadores aprende primero. <b>Ejemplos: C, Java.</b></p>
+                    <div class="code-example">
+                        <h4>Ejemplo en C: Suma de elementos en un array</h4>
+                        <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int arr[] = {1, 2, 3, 4, 5};
+    int sum = 0; // Se inicializa y muta el estado
+    for (int i = 0; i < 5; i++) { // Se controla el flujo de ejecución
+        sum = sum + arr[i];
+    }
+    printf("Suma: %d\n", sum);
+    return 0;
+}
+                        </pre>
+                    </div>
+    
+                    <h4 id="poo">1.3.2 Programación Orientada a Objetos (POO)</h4>
+                    <p>La POO es una evolución del paradigma imperativo que organiza el código en "objetos", que son entidades que contienen tanto datos (atributos) como las funciones que operan sobre esos datos (métodos).  <b>Ejemplos: Java, Python, C#.</b></p>
+                    <p><b>Conceptos Clave:</b>
+                    <ul>
+                        <li><b>Clases y Objetos:</b> Una <b>clase</b> es la plantilla (por ejemplo, "Coche") y un <b>objeto</b> es una instancia concreta de esa plantilla (por ejemplo, "miCoche").</li>
+                        <li><b>Herencia:</b> Permite que una clase derive de otra, heredando sus características. Esto promueve la reutilización de código y la creación de jerarquías.</li>
+                        <li><b>Polimorfismo:</b> La capacidad de que un objeto tome muchas formas. Por ejemplo, una función puede recibir un objeto "Animal" y comportarse de manera diferente si es un "Perro" o un "Gato".</li>
+                        <li><b>Encapsulamiento:</b> El proceso de ocultar los detalles internos de un objeto y exponer solo una interfaz pública controlada, protegiendo los datos de un acceso indebido.</li>
+                    </ul>
+                    <div class="code-example">
+                        <h4>Ejemplo en Python: Polimorfismo</h4>
+                        <pre>
+class Vehiculo:
+    def mover(self):
+        return "El vehículo se mueve."
+
+class Coche(Vehiculo):
+    def mover(self):
+        return "El coche acelera."
+
+class Barco(Vehiculo):
+    def mover(self):
+        return "El barco navega."
+
+def funcion_mover(vehiculo):
+    print(vehiculo.mover())
+
+coche = Coche()
+barco = Barco()
+funcion_mover(coche) # Salida: El coche acelera.
+funcion_mover(barco) # Salida: El barco navega.
+                        </pre>
+                    </div>
+    
+                    <h4 id="funcional">1.3.3 Programación Funcional</h4>
+                    <p>Se centra en la evaluación de expresiones y funciones matemáticas, evitando el cambio de estado y los datos mutables. Las **funciones puras** son el pilar de este paradigma: su salida depende únicamente de sus entradas y no causan efectos secundarios.  Este enfoque tiene beneficios significativos para la concurrencia y la depuración. <b>Ejemplos: Haskell, Scala, Lisp.</b></p>
+                    <div class="code-example">
+                        <h4>Ejemplo en Python: Funciones Puras y de Orden Superior</h4>
+                        <pre>
+# Función pura
+def suma(a, b):
+    return a + b
+
+# Función impura
+saldo_global = 100
+def sumar_a_saldo(monto):
+    global saldo_global
+    saldo_global += monto
+    return saldo_global
+
+# Ejemplo de `map` y `filter` en Python
+numeros = [1, 2, 3, 4, 5, 6]
+dobles_pares = list(map(lambda x: x * 2, filter(lambda x: x % 2 == 0, numeros)))
+print(f"Lista original: {numeros}")
+print(f"Resultado con map y filter: {dobles_pares}")
+# Salida: [4, 8, 12]
+                        </pre>
+                    </div>
+                    
+                    <h4 id="logica">1.3.4 Programación Lógica</h4>
+                    <p>Este paradigma es el más declarativo de todos. Se basa en el conocimiento y las relaciones para encontrar la respuesta. El programador define <b>hechos</b> (verdades) y <b>reglas</b> (cómo se relacionan los hechos). El motor de inferencia del lenguaje se encarga de deducir las respuestas. Es como una base de datos de conocimiento a la que se le hacen preguntas. <b>Ejemplo: Prolog.</b></p>
+                    <div class="code-example">
+                        <h4>Ejemplo en Prolog: Recorrido en un Grafo</h4>
+                        <pre>
+% Hechos
+conectado(a, b).
+conectado(b, c).
+conectado(c, d).
+conectado(b, d).
+
+% Reglas
+camino(X, Y) :- conectado(X, Y).
+camino(X, Y) :- conectado(X, Z), camino(Z, Y).
+
+% Preguntas (queries)
+% ?- camino(a, d).
+% true.
+% ?- camino(b, X).
+% X = c ;
+% X = d
+                        </pre>
+                    </div>
+                </article>
+
+                <div class="comparison-table">
+                    <h3>Cuadro Comparativo de Paradigmas</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Aspecto</th>
+                                <th>Imperativo</th>
+                                <th>POO</th>
+                                <th>Funcional</th>
+                                <th>Lógica</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><b>Enfoque</b></td>
+                                <td>Cómo se hace (pasos)</td>
+                                <td>Objetos y su interacción</td>
+                                <td>Qué se hace (funciones puras)</td>
+                                <td>Qué es verdad (hechos y reglas)</td>
+                            </tr>
+                            <tr>
+                                <td><b>Manejo del Estado</b></td>
+                                <td>Variables mutables, efectos secundarios</td>
+                                <td>Estado encapsulado en objetos</td>
+                                <td>Sin estado mutable (inmutabilidad)</td>
+                                <td>Sin estado, basado en inferencia</td>
+                            </tr>
+                            <tr>
+                                <td><b>Ventajas</b></td>
+                                <td>Eficiencia, control de hardware</td>
+                                <td>Modularidad, reutilización</td>
+                                <td>Paralelismo, código seguro</td>
+                                <td>Representación del conocimiento</td>
+                            </tr>
+                            <tr>
+                                <td><b>Desafíos</b></td>
+                                <td>Difícil de depurar</td>
+                                <td>Complejidad en jerarquías</td>
+                                <td>Curva de aprendizaje, rendimiento</td>
+                                <td>Eficiencia, no ideal para todos los problemas</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <article id="analisis-estilos">
+                    <h3>1.4 Analizando Diferentes Estilos</h3>
+                    <p>La elección de un estilo depende de los <b>criterios de análisis</b> como la <b>simplicidad</b>, <b>eficiencia</b> y <b>escalabilidad</b>. Los lenguajes modernos son a menudo <b>híbridos</b>, permitiendo la interoperabilidad para aprovechar las fortalezas de cada paradigma, por ejemplo, usando un estilo funcional para tareas de procesamiento de datos dentro de una aplicación orientada a objetos.</p>
+    
+                    <h4 id="evaluacion-expresiones">1.4.1 Evaluación de Expresiones</h4>
+                    <p>La <b>evaluación estricta</b> (eager) evalúa una expresión tan pronto como se vincula a una variable, como en Python. La <b>evaluación perezosa (lazy)</b> retrasa la evaluación hasta que el valor es realmente necesario, permitiendo trabajar con estructuras de datos infinitas de manera eficiente. Lenguajes como <b>Haskell</b> la usan por defecto, optimizando el rendimiento y el uso de la memoria en ciertos casos.</p>
+    
+                    <h4 id="tipos-datos">1.4.2 Tipos de Datos y Disciplina de Tipos</h4>
+                    <p>La **inmutabilidad** en la programación funcional es un concepto fundamental: una vez que se crea un dato, no se puede modificar. Cualquier "cambio" crea una nueva versión del dato, lo que elimina una clase entera de errores de programación y facilita el desarrollo concurrente. Además, la **disciplina de tipos** es crucial. El **tipado estático** (Java, C++) detecta errores en tiempo de compilación, mientras que el **tipado dinámico** (Python, JavaScript) los detecta en tiempo de ejecución. La **inferencia de tipos**, presente en lenguajes funcionales como Haskell, proporciona la seguridad del tipado estático sin la verbosidad de declarar cada tipo explícitamente.</p>
+                    <img src="https://placehold.co/600x400/3f51b5/white?text=Inferencia+de+Tipos" alt="Diagrama que muestra cómo un compilador de Haskell infiere el tipo de una función.">
+
+                    <h4 id="funciones">1.4.3 Funciones</h4>
+                    <p>Una **función pura** es determinista y no causa efectos secundarios (como modificar una variable global o escribir en un archivo). Las **funciones de orden superior** son un concepto poderoso que permite la **composición de funciones**, combinando funciones simples para construir lógicas más complejas, como si fueran ladrillos de Lego. La **recursividad**, una función que se llama a sí misma, es una técnica natural en la programación funcional para resolver problemas que en la programación imperativa requerirían bucles. </p>
+                </article>
+    
+                <article id="conclusiones-tema1">
+                    <h3>1.5 Conclusiones del Tema: Por qué son Relevantes Hoy</h3>
+                    <p>Aprender programación lógica y funcional es más que un ejercicio académico. Sus principios, como la inmutabilidad y la ausencia de efectos secundarios, son la base de los sistemas modernos. Son ideales para el desarrollo de software en áreas como la **inteligencia artificial**, donde el procesamiento de grandes volúmenes de datos se beneficia de la programación declarativa, el **Big Data** y los **sistemas distribuidos**, donde la concurrencia es un desafío constante y la programación funcional ofrece soluciones elegantes y seguras.</p>
+                    <img src="https://placehold.co/600x400/00796b/white?text=Sistemas+Distribuidos+y+Big+Data" alt="Ilustración de un sistema de Big Data con nodos interconectados.">
+                </article>
+            </section>
+    
+            <section id="tema-2">
+                <h2>TEMA 2: Administración de Redes</h2>
+    
+                <article id="intro-redes">
+                    <h3>2.1 Introducción a la Administración de Redes</h3>
+                    <p>La <b>administración de redes</b> es el proceso de gestionar, operar y mantener la infraestructura de una red de computadoras. Su objetivo principal es asegurar la **disponibilidad**, el **rendimiento**, la **seguridad** y la **confiabilidad** de la red.  El modelo <b>FCAPS</b> es un estándar internacionalmente reconocido que organiza estas funciones clave de manera lógica.</p>
+                </article>
+    
+                <article id="fcaps">
+                    <h3>2.2 Funciones de la Administración de Redes (FCAPS)</h3>
+    
+                    <h4 id="configuracion">2.2.1 Configuración (Configuration)</h4>
+                    <p>Implica la instalación, configuración y mantenimiento del hardware y software de red. La <b>automatización de configuraciones</b> con herramientas como <b>Ansible</b>, <b>Puppet</b> o **SaltStack** ha revolucionado el sector, permitiendo a los administradores gestionar cientos o miles de dispositivos de forma centralizada. La **Infraestructura como Código (IaC)** es un concepto moderno que aplica los principios de la programación a la configuración de la infraestructura, lo que aumenta la consistencia y reduce los errores.</p>
+                    <div class="code-example">
+                        <h4>Ejemplo: Tarea de Ansible para instalar un paquete</h4>
+                        <pre>
+- name: Instalar Apache en servidores web
+  hosts: webservers
+  tasks:
+  - name: Instalar el paquete httpd (Apache)
+    yum:
+      name: httpd
+      state: latest
+                        </pre>
+                    </div>
+    
+                    <h4 id="fallas">2.2.2 Fallas (Fault)</h4>
+                    <p>Se refiere a la detección, diagnóstico y corrección de fallas en la red. Las herramientas de monitoreo como **Nagios**, **Zabbix** o **Prometheus** son esenciales. Estas herramientas no solo detectan problemas, sino que también ayudan a aislar la causa raíz.  La **alta disponibilidad** y la **redundancia** (por ejemplo, tener un router o servidor de respaldo) son estrategias clave para minimizar el tiempo de inactividad.</p>
+                    
+                    <h4 id="contabilidad">2.2.3 Contabilidad (Accounting)</h4>
+                    <p>Monitorea y registra el uso de los recursos de la red para fines de facturación o gestión de políticas. Permite a las organizaciones controlar el uso de ancho de banda por parte de los usuarios o departamentos, así como imponer <b>políticas de ancho de banda</b> para asegurar que las aplicaciones críticas tengan prioridad.</p>
+    
+                    <h4 id="desempeno">2.2.4 Desempeño (Performance)</h4>
+                    <p>Evalúa la salud de la red en base a métricas como la <b>latencia</b> (el tiempo que tarda un paquete en viajar), el <b>throughput</b> (cantidad de datos transferidos en un tiempo) y el <b>jitter</b> (variación en la latencia).  La **Calidad de Servicio (QoS)** es un conjunto de técnicas para priorizar el tráfico, asegurando un rendimiento óptimo para aplicaciones sensibles al tiempo como la voz sobre IP (VoIP) o el streaming de video. Herramientas como **SNMP** y **NetFlow** son estándares para la recolección de estas métricas.</p>
+    
+                    <h4 id="seguridad">2.2.5 Seguridad (Security)</h4>
+                    <p>Protege la red de amenazas, tanto internas como externas. Las amenazas comunes incluyen los ataques de **DDoS**, el <b>sniffing</b> (escucha de tráfico de red) y el <b>spoofing</b> (suplantación de identidad). La administración de la seguridad incluye la implementación de <b>políticas de acceso</b>, la configuración de **firewalls** para controlar el tráfico y el despliegue de **IDS/IPS** (Sistemas de Detección/Prevención de Intrusiones) para identificar y bloquear actividades sospechosas.</p>
+                    <img src="https://placehold.co/600x400/5d4037/white?text=Diagrama+de+Seguridad+de+Red" alt="Diagrama de un esquema de seguridad de red con firewall, IDS e IPS.">
+                </article>
+    
+                <article id="relacion-programacion-redes">
+                    <h3>2.3 Relación entre Programación y Administración de Redes</h3>
+                    <p>La línea entre la programación y la administración de redes se ha vuelto cada vez más borrosa. La programación es fundamental para la **automatización de redes**, gestionando tareas repetitivas y complejas a través de scripts en lenguajes como Python. La programación funcional, con su enfoque en el manejo de eventos, es ideal para la **telemetría** y el **monitoreo de redes** en tiempo real. Finalmente, el concepto de **Redes Definidas por Software (SDN)** desacopla el control del hardware del plano de datos, permitiendo una gestión de red programable y centralizada. Esto traslada la inteligencia de la red a un controlador central, que puede ser programado de forma declarativa para definir el comportamiento del tráfico, alineándose perfectamente con los paradigmas más modernos de la programación.</p>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>Documento de estudio y referencia para los fundamentos de la programación y la administración de redes.</p>
+    </footer>
+
+</body>
+</html>
